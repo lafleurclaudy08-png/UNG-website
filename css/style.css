@@ -1620,3 +1620,18 @@ section h2{
     border-left:5px solid #2563EB;
 
 }
+
+/* Correction menu mobile */
+
+@media(max-width:768px){
+
+    .navbar{
+        align-items:flex-start;
+    }
+
+    .nav-links{
+        align-items:flex-start;
+        text-align:left;
+    }
+
+}
