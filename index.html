@@ -43,7 +43,9 @@
         <span></span>
     </div>
 </a>
-        
+    <button class="menu-toggle" id="menu-toggle">
+    ☰
+   </button>
 
 
         <ul class="nav-links">
@@ -389,7 +391,14 @@ Former aujourd'hui les leaders de demain.
 
 </footer>
 
+<script>
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.querySelector(".nav-links");
 
+menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+</script>
 
 </body>
 </html>

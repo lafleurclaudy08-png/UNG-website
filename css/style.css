@@ -1634,4 +1634,158 @@ section h2{
         text-align:left;
     }
 
+
+/* =========================
+CORRECTION MOBILE UNG
+========================= */
+
+@media(max-width:768px){
+
+    /* NAVBAR MOBILE */
+    .navbar{
+        flex-direction:row;
+        align-items:center;
+        justify-content:space-between;
+        padding:10px 5%;
+        gap:0;
+    }
+
+    .logo img{
+        width:45px;
+        height:45px;
+    }
+
+    .logo h2{
+        font-size:22px;
+    }
+
+    .logo span{
+        font-size:10px;
+    }
+
+
+    /* MENU MOBILE */
+    .nav-links{
+        flex-direction:column;
+        gap:10px;
+    }
+
+
+    /* HERO MOBILE */
+    .hero{
+        min-height:60vh;
+        padding:30px 5%;
+    }
+
+
+    .hero-content{
+        margin-top:0;
+    }
+
+
+    .hero-content h1{
+        font-size:30px;
+        line-height:1.2;
+        margin-bottom:15px;
+    }
+
+
+    .hero-content p{
+        font-size:15px;
+        margin-bottom:20px;
+    }
+
+
+    .hero-buttons{
+        gap:15px;
+    }
+
+
+    .btn{
+        width:auto;
+        padding:10px 20px;
+    }
+
+}
+
+
+/* TELEFON PI PETI */
+@media(max-width:480px){
+
+    .navbar{
+        padding:8px 4%;
+    }
+
+
+    .logo img{
+        width:40px;
+        height:40px;
+    }
+
+
+    .logo h2{
+        font-size:20px;
+    }
+
+
+    .hero{
+        min-height:55vh;
+        padding:25px 4%;
+    }
+
+
+    .hero-content h1{
+        font-size:26px;
+    }
+
+
+    .hero-content p{
+        font-size:14px;
+    }
+
+}
+}
+
+/* MENU HAMBURGER */
+
+.menu-toggle{
+    display:none;
+    background:none;
+    border:none;
+    color:white;
+    font-size:30px;
+    cursor:pointer;
+}
+
+
+@media(max-width:768px){
+
+    .menu-toggle{
+        display:block;
+    }
+
+
+    .navbar{
+        flex-direction:row;
+        align-items:center;
+    }
+
+
+    .nav-links{
+        position:absolute;
+        top:70px;
+        left:0;
+        width:100%;
+        background:#0F172A;
+        display:none;
+        flex-direction:column;
+        padding:20px;
+        text-align:center;
+    }
+
+
+    .nav-links.active{
+        display:flex;
+    }
+
 }
