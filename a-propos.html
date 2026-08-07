@@ -36,8 +36,10 @@
 
     </div>
 
-
-
+    <button class="menu-toggle" id="menu-toggle">
+    ☰
+   </button>
+   
     <ul class="nav-links">
 
         <li><a href="index.html">Accueil</a></li>
@@ -486,6 +488,14 @@ Former aujourd'hui les leaders de demain.
 © 2026 UNG - Tous droits réservés
 </p>
 
+<script>
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.querySelector(".nav-links");
+
+menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+</script>
 
 </footer>
 </body>
