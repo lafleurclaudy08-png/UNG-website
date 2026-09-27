@@ -1789,3 +1789,50 @@ CORRECTION MOBILE UNG
     }
 
 }
+
+/*================
+Qr code section
+==================*/
+
+
+.qr-section{
+    width: 100%;
+    display: block;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.qr-section h2{
+    display: block;
+    width: 100%;
+    margin: 0 0 15px 0;
+    text-align: center;
+    font-size: 32px;
+}
+
+.qr-section p{
+    display: block;
+    width: 100%;
+    margin: 0 auto 25px auto;
+    text-align: center;
+    line-height: 1.6;
+}
+ .qr-code{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 25px auto;
+ }
+
+ .qr-code img{
+    display: block;
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+ }
+
+ .qr-sections strong{
+    display: block;
+    text-align: center;
+ }
